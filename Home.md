@@ -5,7 +5,7 @@ Welcome to the Lifecourse_Methylome wiki!
 To achieve harmonization without sharing individual level data, we used the meffil R package.
 
 + [1: generate `qc.object` files for each cohort](https://github.com/stegosaurusrox/Lifecourse_Methylome/wiki/1.-generate-qc.object-files)
-+ 2: merge `qc.object` files, quantile normalize together, send `norm.object` files back
++ [2: merge `qc.object` files, quantile normalize together, send `norm.object` files back](https://github.com/stegosaurusrox/Lifecourse_Methylome/wiki/2.-merge-qc.object-files)
 + 3: use `qc.object` files to normalize samples
 
 ## 2) extract CpG-specific summary statistics
