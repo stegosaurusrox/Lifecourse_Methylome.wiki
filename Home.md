@@ -9,3 +9,5 @@ To achieve harmonization without sharing individual level data, we used the meff
 + [3: use `norm.object` files to normalize samples](https://github.com/stegosaurusrox/Lifecourse_Methylome/wiki/3.-normalize-samples)
 
 ## 2) extract CpG-specific summary statistics
+
+To extract summary stats per CpG, we used this [script](https://github.com/stegosaurusrox/Lifecourse_Methylome/blob/master/basicstats.R).
